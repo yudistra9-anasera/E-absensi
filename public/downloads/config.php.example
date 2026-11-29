@@ -1,0 +1,21 @@
+<?php
+/**
+ * Konfigurasi Privat Database & Keamanan Backend e-Absensi PT Etam Bersama Lestari
+ * Simpan berkas ini di server cPanel: /home/eabp2915/public_html/api/config.php
+ * Hak akses berkas yang direkomendasikan: chmod 600 config.php
+ *
+ * PERINGATAN KEAMANAN:
+ * - Jangan pernah membagikan atau menyimpan berkas ini di repositori publik.
+ * - Ganti jwt_secret dengan string acak minimal 32 - 64 karakter heksadesimal unik.
+ */
+
+return [
+    'host'   => 'localhost',
+    'dbname' => 'eabp2915_absensi',
+    'user'   => 'eabp2915_user',
+    'pass'   => 'GANTI_DENGAN_PASSWORD_MYSQL_CPANEL_ANDA',
+    
+    // Kunci Rahasia Enkripsi Token Server-Side (HMAC-SHA256)
+    // Generate nilai acak unik di terminal cPanel: openssl rand -hex 32
+    'jwt_secret' => 'GANTI_DENGAN_KUNCI_RAHASIA_SERVER_64_KARAKTER_HEX_UNIK',
+];

@@ -1,0 +1,6 @@
+{
+  "name": "e-Absensi Dashboard",
+  "description": "Web Dashboard Rekap dan Monitoring untuk Aplikasi Android e-Absensi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="embShieldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a331f"/>
+      <stop offset="50%" stop-color="#144d2d"/>
+      <stop offset="100%" stop-color="#072b19"/>
+    </linearGradient>
+
+    <linearGradient id="embGoldWing" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#dfa84a"/>
+      <stop offset="60%" stop-color="#c98a30"/>
+      <stop offset="100%" stop-color="#a46d1f"/>
+    </linearGradient>
+
+    <linearGradient id="embLeafGreen" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#1e5f38"/>
+      <stop offset="50%" stop-color="#2a7b49"/>
+      <stop offset="100%" stop-color="#0e3d22"/>
+    </linearGradient>
+
+    <linearGradient id="embSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(0, 5)">
+    <!-- Person Head -->
+    <circle cx="200" cy="55" r="38" fill="#0d4227" />
+
+    <!-- Right Golden Wing -->
+    <path d="M 235 110 
+             C 275 80, 315 130, 318 190 
+             C 320 225, 305 275, 275 315 
+             C 255 342, 230 365, 215 372 
+             C 215 345, 218 310, 230 265 
+             C 240 225, 255 190, 272 150 
+             C 250 145, 238 125, 235 110 Z" 
+          fill="url(#embGoldWing)" />
+
+    <!-- Center/Right Green Shield Section -->
+    <path d="M 200 115 
+             C 225 105, 248 115, 270 145 
+             C 250 190, 235 230, 225 270 
+             C 215 315, 210 350, 212 372 
+             C 200 375, 185 365, 175 350
+             C 178 300, 188 230, 200 115 Z" 
+          fill="#144f2d" />
+
+    <!-- Left Main Green Shield Body -->
+    <path d="M 50 100 
+             C 105 95, 145 108, 195 160 
+             C 185 240, 175 305, 172 350 
+             C 150 365, 110 370, 80 330 
+             C 45 285, 38 220, 42 160 
+             C 44 125, 46 108, 50 100 Z" 
+          fill="url(#embShieldBg)" />
+
+    <!-- Left Wing Upper Green Frond -->
+    <path d="M 50 100 
+             C 110 95, 155 120, 190 170 
+             C 145 175, 100 175, 50 185 
+             C 46 150, 48 120, 50 100 Z" 
+          fill="url(#embLeafGreen)" />
+
+    <!-- Sheen overlay -->
+    <path d="M 52 102 
+             C 100 98, 140 120, 170 160 
+             C 125 165, 80 165, 52 172 Z" 
+          fill="url(#embSheen)" />
+
+    <!-- Middle Left Green Frond Leaf -->
+    <path d="M 46 200 
+             C 95 195, 140 210, 182 250 
+             C 140 258, 95 265, 58 285 
+             C 50 255, 47 225, 46 200 Z" 
+          fill="url(#embLeafGreen)" />
+
+    <!-- Lower Left Leaf -->
+    <path d="M 64 300 
+             C 100 285, 140 295, 175 320 
+             C 145 350, 105 358, 76 335 
+             C 68 322, 65 310, 64 300 Z" 
+          fill="#0c3820" />
+
+    <!-- White Palm Frond Veins -->
+    <path d="M 198 370 
+             C 192 310, 188 250, 188 185 
+             C 194 185, 198 250, 204 370 Z" 
+          fill="#ffffff" />
+
+    <path d="M 188 195 
+             C 135 180, 85 185, 46 195 
+             C 47 187, 85 174, 188 185 Z" 
+          fill="#ffffff" />
+
+    <path d="M 189 255 
+             C 140 248, 95 260, 56 292 
+             C 59 283, 98 240, 189 245 Z" 
+          fill="#ffffff" />
+
+    <path d="M 192 320 
+             C 155 315, 115 325, 76 345 
+             C 80 338, 120 308, 192 312 Z" 
+          fill="#ffffff" />
+
+    <path d="M 194 185 
+             C 215 150, 235 125, 255 110 
+             C 248 118, 225 148, 198 190 Z" 
+          fill="#ffffff" />
+  </g>
+</svg>
